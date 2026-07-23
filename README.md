@@ -253,4 +253,4 @@ import { FakeStorage } from '@softwarity/store';
 
 ## License
 
-MIT
+Apache-2.0

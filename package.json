@@ -2,7 +2,7 @@
   "name": "@softwarity/store",
   "version": "1.19.2",
   "author": "softwarity",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "description": "Angular store module by softwarity",
   "repository": {
     "type": "git",
