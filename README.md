@@ -1,7 +1,6 @@
 # @softwarity/store
 
 [![CI](https://github.com/softwarity/store/actions/workflows/main.yml/badge.svg)](https://github.com/softwarity/store/actions/workflows/main.yml)
-[![Publish to NPM](https://github.com/softwarity/store/actions/workflows/tag.yml/badge.svg)](https://github.com/softwarity/store/actions/workflows/tag.yml)
 [![npm version](https://badge.fury.io/js/@softwarity%2Fstore.svg)](https://badge.fury.io/js/@softwarity%2Fstore)
 
 `@softwarity/store` lets you persist UI preferences (visible columns, sort order, page size, filters, sidebar state…) directly in the browser — no server-side persistence needed. No API endpoints, no database tables, no extra round-trips: everything stays client-side, where UI preferences belong.
